@@ -47,7 +47,7 @@
 <td width="35%" align="center" valign="middle">
 <!-- Profile Photo -->
 <img
-  src="./assets/Professional%20Pink%20Blouse%20Headshot.png"
+  src="./Professional%20Pink%20Blouse%20Headshot.png"
   width="220"
   alt="Yuvasree M - Data Science"
 />
