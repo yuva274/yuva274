@@ -45,12 +45,16 @@
 </td>
 
 <td width="35%" align="center" valign="middle">
+<!-- Profile Photo -->
+<img
+  src="./assets/Professional%20Pink%20Blouse%20Headshot.png"
+  width="220"
+  alt="Yuvasree M - Data Science"
+/>
 
-<!-- Upload your photo as assets/profile.png -->
-<img src="assets/Professional Pink Blouse Headshot.png" width="220" alt="Yuvasree M - Data Science"/>
+<br/>
 
 **✨ Code • Learn • Innovate ✨**
-
 </td>
 </tr>
 </table>
