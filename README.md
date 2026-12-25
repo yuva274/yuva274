@@ -47,7 +47,7 @@
 <td width="35%" align="center" valign="middle">
 
 <!-- Upload your photo as assets/profile.png -->
-<img src="assets/profile.png" width="220" alt="Yuvasree M - Data Science"/>
+<img src="assets/Professional Pink Blouse Headshot.png" width="220" alt="Yuvasree M - Data Science"/>
 
 **✨ Code • Learn • Innovate ✨**
 
