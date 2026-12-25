@@ -55,8 +55,12 @@
 </td>
 <td width="35%" align="center" valign="middle">
 
-<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbWJ0Z3N6eHk4a2F6c2F5b2Z0b2J2dWJ4dGZ6bWZ5dGQ4bG5pZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/LMcB8XospGZO8UQq87/giphy.gif" width="220" alt="Coding animation"/>
-
+<img
+  src="./assets/profile.png"
+  width="220"
+  alt="Yuvasree M - Data Scientist"
+  style="border-radius: 50%;"
+/>
 <br/>
 
 **✨ Code • Learn • Innovate ✨**
